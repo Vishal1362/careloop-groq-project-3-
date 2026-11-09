@@ -1,0 +1,72 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --font-display: "Fraunces", ui-serif, Georgia, "Times New Roman", serif;
+  --font-sans: "Figtree", ui-sans-serif, system-ui, sans-serif;
+
+  --color-canvas: #f2eee4;
+  --color-surface: #fffcf6;
+  --color-surface-2: #eae4d6;
+  --color-ink: #15241c;
+  --color-muted: #5e6d65;
+  --color-faint: #8a948d;
+  --color-line: #d9d2c3;
+  --color-primary: #1a6b54;
+  --color-primary-fg: #f4faf7;
+  --color-primary-soft: #dceee6;
+  --color-urgent: #9f3a2a;
+  --color-urgent-soft: #f6e4de;
+  --color-watch: #8a5a1f;
+  --color-watch-soft: #f5ead6;
+  --color-ok: #1a6b54;
+  --color-ok-soft: #dceee6;
+  --color-forest: #10241c;
+  --color-forest-fg: #e6efe9;
+  --color-forest-muted: #b7c9bf;
+
+  --radius-xs: 0.25rem;
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1.25rem;
+  --radius-xl: 1.75rem;
+
+  --shadow-lg: 0 18px 40px -24px rgb(21 36 28 / 0.35);
+
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --motion-quick: 150ms;
+  --motion-fast: 250ms;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body {
+    margin: 0;
+    background: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    line-height: 1.5;
+  }
+  h1, h2, h3 {
+    text-wrap: balance;
+    letter-spacing: -0.03em;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

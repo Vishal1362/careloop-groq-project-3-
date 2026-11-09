@@ -1,0 +1,1 @@
+import{c as e}from"./createLucideIcon-DLeQntNl.js";import{g as t,t as n}from"./skeleton-DbUwhDLc.js";import{i as r}from"./index-DegJIXLd.js";import{t as i}from"./auth-screen-DQswxkyt.js";var a=e();function o(){let{user:e,isPending:o}=t();return o?(0,a.jsx)(n,{className:`h-screen w-full`}):e?(0,a.jsx)(r,{to:`/`}):(0,a.jsx)(i,{mode:`login`})}export{o as component};
